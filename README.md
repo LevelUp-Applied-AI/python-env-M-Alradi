@@ -27,3 +27,14 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+
+## When to use each
+
+1. When you would choose a Jupyter notebook over a script:
+We use notebooks when we exploring datasets, outlining a concept for someone to make things clear 
+and when we want to debug a problem (Erorr) by running a script line by line to know where the error exact lovation.
+
+2. When you would choose a script over a notebook: 
+We use scripts when we have a pipeline code with a workflow or
+the scripts depends on each other where some models imports and inherets other models.
